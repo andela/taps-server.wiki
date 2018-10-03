@@ -50,3 +50,10 @@ User should be able to login through this form
 **DESIGN Notes**
 Simple and attractive UI
 ```
+
+Example of Chore Story description
+
+```
+**Why is this important**
+It automates the whole testing modules when someone pushes a commit or when opening a pull request
+```
